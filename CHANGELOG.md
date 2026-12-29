@@ -3,8 +3,9 @@
 Selected project milestones. Source revisions, fabrication progress and hardware
 validation are separate; see [project history](docs/PROJECT-HISTORY.md).
 
-## 29 December 2026 · Reproduction and safety
+## 29 December 2026 · Project links, reproduction and safety
 
+- Linked the A7 and X1 SIMM designs and the A4000D IDE expansion. Aligned the project history and handover with the existing A4000D test report.
 - Added the [safety notice](DISCLAIMER.md) and a warning in the README.
 - Clarified [permission for personal and non-commercial builds](NOTICE.md#permission-to-reproduce) and how to request commercial use. The PCB and fabrication files are unchanged.
 
@@ -13,6 +14,10 @@ validation are separate; see [project history](docs/PROJECT-HISTORY.md).
 - Add **LG/GoldStar GM71C18160CJ-6/-7** and **Samsung KM416C1200AJ-6/-7** as **high-confidence, untested candidate** replacements for future Rev A7 builds.
 - Record FPM, 5 V, 1M × 16, 1K refresh and SOJ package requirements, source references, excluded similarly named parts and a physical validation plan.
 - No alternative chips have been tested in the A4000D. The proven Hyundai assembly, KiCad design, footprints, existing BOMs and manufacturing outputs are unchanged.
+
+## 7 November 2026 · First Amiga 4000D test
+
+- [Kickstart Memory Scan detected 18 MB](docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md) across five A7 modules. Extended testing remains outstanding.
 
 ## Unreleased documentation change, 24 October 2026
 

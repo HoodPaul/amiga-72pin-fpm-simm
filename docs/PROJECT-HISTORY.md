@@ -75,13 +75,14 @@ was supplied. The A7 CAD, BOMs and manufacturing exports remain unchanged.
 A repository documentation foundation was prepared to help future engineers
 and AI tools continue from the current files and dated evidence.
 
-No revision has been physically validated in an Amiga. The intended 8 MB assembly providing 2 MB Chip RAM remains an inference from host wiring. CAD connectivity and mapping checks are separate from timing, refresh, fit and hardware testing.
+At that stage, using the 8 MB assembly for 2 MB of Chip RAM was still an inference from host wiring.
 
 The inherited native contact setback remains 0.2286 mm against the 0.50 mm
 generic edge rule; JLCPCB compensation reduces it to approximately 0.221 mm.
-No bevel is selected for this batch. Finished thickness, edge quality, donor
-health, assembly and socket fit still require inspection. A7 remains an
-unvalidated prototype design; the CAM review does not establish hardware
-operation or qualify another manufacturer's process.
+The batch was ordered without a bevel. At the time of CAM review, finished thickness, edge quality, donor health, assembly and socket fit still required inspection. The CAM review alone cannot establish hardware operation or qualify another manufacturer’s process.
+
+## First Amiga 4000D test
+
+The [7 November 2026 A4000D test](2026-11-07-FIRST-A4000D-HARDWARE-TEST.md) recorded 2 MB of Chip RAM from one 8 MB double-sided SIMM and 16 MB of Fast RAM from four 4 MB single-sided SIMMs. All five used Hyundai HY5118160JC-70 chips. Extended diagnostics are still pending. The alternative configuration with two 8 MB Fast RAM modules remains untested.
 
 See [validation.txt](validation.txt) for current check results and [the README](../README.md) for assembly options, fabrication issues and attribution.

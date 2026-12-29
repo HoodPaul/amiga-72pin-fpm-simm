@@ -2,9 +2,13 @@
 
 Last updated: 29 December 2026.
 
-Reviewed source baseline: `b6bf8ff9898979521396618cf54d43f41eb394d4` on `main`.
+Reviewed source baseline: `7ffd5dba682106043f3e4e57f4983ee20de878ec` on `main`.
 This identifies the source reviewed before this documentation change, not a
 claim that a later checkout or manufacturing batch uses that exact commit.
+
+## 29 December 2026 · Project links
+
+Linked the A7 and X1 SIMM designs and the A4000D IDE expansion. Aligned the project history and handover with the existing A4000D test report. Checked the README links and reviewed the file changes against `7ffd5dba6821`. The design and manufacturing files are unchanged.
 
 ## 29 December 2026 · Reproduction and safety
 
@@ -17,6 +21,10 @@ Read [AGENTS.md](../AGENTS.md), the [documentation index](README.md),
 The project is the A7 common PCB for 4 MB single-sided and 8 MB double-sided
 5 V FPM modules, intended for Amiga 4000 experiments. Paul of UK Computing,
 Jon of JMC Electronics and AI assistance through Codex are credited collaborators.
+
+## Current hardware evidence
+
+The [7 November 2026 A4000D test](2026-11-07-FIRST-A4000D-HARDWARE-TEST.md) recorded 2 MB of Chip RAM from one 8 MB double-sided SIMM and 16 MB of Fast RAM from four 4 MB single-sided SIMMs. All five used Hyundai HY5118160JC-70 chips. Extended diagnostics are still pending. The alternative configuration with two 8 MB Fast RAM modules remains untested. Record extended memory and retention test results for this configuration before drawing broader conclusions.
 
 ## Position on 24 October 2026
 

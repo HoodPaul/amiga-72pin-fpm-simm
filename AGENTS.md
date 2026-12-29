@@ -20,11 +20,11 @@ Do not run historical generation/routing scripts as routine maintenance. `apply_
 - Follow `BOM.csv`, `assembly-options.csv` and the chosen `variants/` BOM/schematic. Current capacitors are **220 nF**, not the older 100 nF proposal.
 - For 70 ns: 4 MB fits PD1/PD2/PD3 and leaves R1–R4 unfitted; 8 MB fits R1/R2 at 0 ohm, R3/R4 at 10 kohm and PD3, leaving PD1/PD2 open. PD4 stays open. Verify the selected build rather than transcribing an older jumper table.
 - HY5118160JC-70 is the specified 70 ns DRAM; HY5118160BJC-60 is the documented 60 ns alternative. Similar names, EDO parts and different refresh organisations are not approved substitutes. PD straps do not make a chip faster.
-- An 8 MB assembly intended to supply 2 MB Chip RAM remains an untested host-wiring inference, not an 8 MB Chip RAM upgrade or confirmed compatibility.
+- The [A4000D test](docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md) recognised 2 MB of Chip RAM from the 8 MB assembly. Do not claim 8 MB of addressable Chip RAM or general compatibility.
 
 ## Evidence and current manufacturing status
 
-Paul reports on 24 October 2026 that fabrication of the 15 JLCPCB boards is complete and they are in transit. Do not mark them received, assembled or tested without new evidence. Donor RAM was last reported in transit on 21 October; no later receipt is confirmed.
+Paul reported 15 JLCPCB boards in transit on 24 October 2026. On 7 November, five assembled A7 boards with Hyundai HY5118160JC-70 chips were recognised in one A4000D. Do not infer a delivery date, receipt of the full batch or extended stability from this result.
 
 The batch uses ENIG and no bevel, not the earlier selective hard-gold/bevel proposal. Do not change CAD/exports or reorder boards based on a status update. Keep CAD checks, manufacturer CAM review, fabrication progress, physical inspection and host testing separate.
 

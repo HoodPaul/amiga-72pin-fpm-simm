@@ -1,6 +1,6 @@
 # Amiga 72-pin FPM SIMM
 
-A common PCB for **4 MB single-sided** and **8 MB double-sided** 5 V FPM SIMMs, developed for Amiga 4000 motherboard memory configurations. Current revision: **A7**.
+**Revision A7** uses one PCB for **4 MB single-sided** and **8 MB double-sided** 5 V FPM memory modules for the Amiga 4000.
 
 > [!WARNING]
 > **Hobbyist project. Build and use at your own risk.**
@@ -9,13 +9,20 @@ A common PCB for **4 MB single-sided** and **8 MB double-sided** 5 V FPM SIMMs, 
 >
 > Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
 
-The project began with a wish to make RAM that visually matches Re-Amiga systems: **black PCB, white silkscreen and gold contacts and exposed pads**.
+## First Amiga 4000D test
 
-**FIRST SUCCESSFUL HARDWARE TEST: 7 November 2026.** Five custom Rev A7 SIMMs installed in an Amiga 4000D were recognised by Kickstart Memory Scan as **18.00 MB total (2.00 MB Chip RAM + 16.00 MB Fast RAM)**. The Chip RAM socket contained one physically **8 MB double-sided** module, recognised as **2 MB Chip RAM**; the four Fast RAM sockets contained four **4 MB front-only** modules. Paul reports the machine alive and working. This establishes initial detection and operation, not a completed extended memory, refresh, retention or graphics/DMA diagnostic. See the [first hardware test report](docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md).
+On 7 November 2026, Kickstart Memory Scan recognised **18 MB** across five A7 modules fitted with Hyundai HY5118160JC-70 chips.
 
-**Previous manufacturing milestone, 24 October 2026:** All 15 JLCPCB PCBs were reported manufactured and in transit. Five have since been assembled and demonstrated in the host. Exact receipt date, full shipment count and finished-board measurements have not been recorded. See the [manufacturing record](docs/FABRICATION-OPTIONS.md) and [production-file review](docs/JLCPCB-PRODUCTION-REVIEW.md).
+| Socket | Modules fitted | Memory detected |
+| --- | --- | --- |
+| Chip RAM | One 8 MB double-sided SIMM | 2 MB |
+| Fast RAM | Four 4 MB single-sided SIMMs | 16 MB |
 
-For another engineer or AI picking up the project, start with [AGENTS.md](AGENTS.md), the [current AI handover](docs/AI-HANDOVER.md) and the [documentation index](docs/README.md).
+Paul reported that the machine was working. Extended memory, refresh, retention and graphics/DMA tests remain outstanding. See the [first hardware test report](docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md).
+
+## Board preview
+
+The black PCB, white silkscreen and gold contacts were chosen to match Re-Amiga systems.
 
 ![Front appearance](previews/appearance-front.png)
 ![Rear appearance](previews/appearance-rear.png)
@@ -82,6 +89,8 @@ Test the intact donor before desoldering and record orientation/pin 1. One healt
 
 ## Prototype fabrication and remaining checks
 
+On 24 October 2026, Paul reported that JLCPCB had made and dispatched 15 boards. Five were subsequently assembled and tested as described above. The receipt date, full delivery count and finished-board measurements remain unrecorded. See the [manufacturing record](docs/FABRICATION-OPTIONS.md) and [production-file review](docs/JLCPCB-PRODUCTION-REVIEW.md).
+
 - **Current order:** four layers, 1.2 mm nominal, 1 oz copper on all layers, black mask, white silkscreen, **ENIG 2 microinch**, ink-plugged vias, **no bevel**, deburring, no edge plating and no manufacturer mark. See the [ordering settings and screenshots](docs/FABRICATION-OPTIONS.md).
 - **Contacts:** the native pad setback is **0.2286 mm**; CAM copper compensation leaves approximately **0.221 mm**. The original 144 findings against the generic 0.50 mm edge rule remain documented. The reviewed CAM preserves all contacts and functional connections; this is specific to this prototype package, not blanket approval for other manufacturers or bevel processes.
 - **Finish and fit:** the selected ENIG prototype finish differs from the earlier selective hard-gold proposal. Hard gold offers better wear resistance for repeated insertion. Measure the finished connector thickness and inspect edge quality, SOJ fit and socket/case clearance before use. Substantial hand bevelling could cut into the plated contacts.
@@ -103,6 +112,8 @@ python3 source/compare_copper.py
 The current silkscreen preserves the manually edited layout, with UK Computing artwork on the front left and JMC on the front right. Rear assembly notes and PD tables sit beneath the rear chip bodies. Historical generator scripts can overwrite custom artwork; use the [development workflow](source/WORKFLOW.md).
 
 ## Project contents
+
+For design work, start with the [documentation index](docs/README.md), [current handover](docs/AI-HANDOVER.md) and [project instructions](AGENTS.md).
 
 | Path | Purpose |
 |---|---|
@@ -131,3 +142,10 @@ Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and A
 The mechanical starting point is [wiretap-retro/72-pin-SIMM-KiCAD-Template](https://github.com/wiretap-retro/72-pin-SIMM-KiCAD-Template). Its original [template README](source/template-README.md) and [PCB template](source/template.kicad_pcb) are retained. Circuit/package facts come from Hyundai documentation; host behaviour and PD codes are sourced in [compatibility research](docs/compatibility-research.md).
 
 This project is not a measured clone of PCB P1004B746400 / B7464 Rev.A.
+
+## Related projects
+
+- [X1 SIMM for 1M × 4 DRAMs](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4) · See the separate layout for eight or sixteen NEC or Hyundai donor chips.
+- [Amiga 4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) · Explore the dual IDE interface and floppy pass-through for the same desktop system.
+
+[Browse all our public Amiga projects on GitHub](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)

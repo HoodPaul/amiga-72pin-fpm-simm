@@ -11,6 +11,8 @@
 
 ## First Amiga 4000D test
 
+[![Rev A7 SIMM in a test socket with two Hyundai HY5118160JC-70 chips visible](docs/hardware-tests/2026-11-07/rev-a7-test-socket.webp)](docs/hardware-tests/2026-11-07/rev-a7-test-socket.webp)
+
 On 7 November 2026, Kickstart Memory Scan recognised **18 MB** across five A7 modules fitted with Hyundai HY5118160JC-70 chips.
 
 | Socket | Modules fitted | Memory detected |
@@ -18,7 +20,9 @@ On 7 November 2026, Kickstart Memory Scan recognised **18 MB** across five A7 mo
 | Chip RAM | One 8 MB double-sided SIMM | 2 MB |
 | Fast RAM | Four 4 MB single-sided SIMMs | 16 MB |
 
-Paul reported that the machine was working. Extended memory, refresh, retention and graphics/DMA tests remain outstanding. See the [first hardware test report](docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md).
+Paul also photographed Amiga Test Kit 1.21 running separate [4 MB](docs/hardware-tests/2026-11-07/rev-a7-atk-4mb.webp) and [8 MB](docs/hardware-tests/2026-11-07/rev-a7-atk-8mb.webp) tests. Both screens show work in progress. The final results, extended memory tests, refresh, retention and graphics/DMA checks remain unrecorded.
+
+[View all test photographs](docs/hardware-tests/2026-11-07/README.md) · [Read the hardware test report](docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md) · [A4000D build diary](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html#first-memory-test)
 
 ## Board preview
 
@@ -28,7 +32,7 @@ These KiCad renders show the bare A7 board with the black solder mask, white sil
 
 ![Rear of the A7 SIMM showing the population and link settings](previews/kicad-rear.png)
 
-[Front layout drawing](previews/appearance-front.png) · [Rear layout drawing](previews/appearance-rear.png) · [Installed modules](docs/hardware-tests/2026-11-07/a4000d-reva7-installed-simms.png)
+[Front layout drawing](previews/appearance-front.png) · [Rear layout drawing](previews/appearance-rear.png) · [Installed modules](docs/hardware-tests/2026-11-07/rev-a7-five-simms.webp)
 
 ## PCB and files
 

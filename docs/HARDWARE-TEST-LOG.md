@@ -4,7 +4,7 @@
 
 **PASS WITH STATED SCOPE: successful initial Amiga 4000D memory detection and reported operation.** Five Rev A7 modules were fitted: one fully populated 8 MB double-sided module in the Chip RAM socket, detected as **2 MB Chip RAM**, plus four front-only 4 MB modules in the Fast RAM sockets, detected as **16 MB Fast RAM**. Kickstart Memory Scan reports **18.00 MB total, 2.00 MB Chip, 16.00 MB Fast and 0.00 MB Slow**. Paul reports the system alive and working and supplied photographs of the fitted modules and scan display.
 
-Motherboard revision, memory diagnostic duration, pattern-test completion, refresh/retention, graphics/DMA and cold/warm boot repetition are not yet documented. The remaining two planned A4000D builds are not yet documented as tested. See the [full dated hardware report](2026-11-07-FIRST-A4000D-HARDWARE-TEST.md).
+Paul confirmed the AMIGAstore.eu Rev 2B replica motherboard for his A4000D. The [separate 4 MB and 8 MB tests](hardware-tests/2026-11-07/README.md) show ATK 1.21 running Checkboard #3 and Random Fill respectively. Final results, duration, refresh/retention, graphics/DMA and cold/warm boot repeatability remain unrecorded. The remaining two planned A4000D builds are not yet documented as tested. See the [full dated hardware report](2026-11-07-FIRST-A4000D-HARDWARE-TEST.md).
 
 ### Historical status on 24 October 2026
 

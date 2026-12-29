@@ -87,4 +87,8 @@ The batch was ordered without a bevel. At the time of CAM review, finished thick
 
 The [7 November 2026 A4000D test](2026-11-07-FIRST-A4000D-HARDWARE-TEST.md) recorded 2 MB of Chip RAM from one 8 MB double-sided SIMM and 16 MB of Fast RAM from four 4 MB single-sided SIMMs. All five used Hyundai HY5118160JC-70 chips. Extended diagnostics are still pending. The alternative configuration with two 8 MB Fast RAM modules remains untested.
 
+## 29 December 2026 · Rev A7 test photographs
+
+Paul supplied [four additional views](hardware-tests/2026-11-07/README.md) from the 7 November bench tests. They show a SIMM in its test socket, the 4 MB and 8 MB ATK tests in progress and the five modules installed together. The combined result remains 18 MB detected.
+
 See [validation.txt](validation.txt) for current check results and [the README](../README.md) for assembly options, fabrication issues and attribution.

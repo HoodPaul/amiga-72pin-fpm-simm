@@ -2,9 +2,13 @@
 
 Last updated: 29 December 2026.
 
-Reviewed source baseline: `b1f5bc1b3c891a7d4587a51b0df863a5fb17bea8` on `main`.
+Reviewed source baseline: `d3e99a2dc3838de87a76dd99e91f068394c53177` on `main`.
 This identifies the source reviewed before this documentation change, not a
 claim that a later checkout or manufacturing batch uses that exact commit.
+
+## 29 December 2026 · Test photographs
+
+Checked the [photographs](hardware-tests/2026-11-07/README.md), ATK address ranges, module sizes, links and documentation changes against `d3e99a2dc383`. The 4 MB and 8 MB single-region tests were in progress. The five-module result remains 18 MB detected. Record the duration, patterns, final result and any errors on the next complete run. The design, assembly files, manufacturing data and archived checks are unchanged.
 
 ## 29 December 2026 · KiCad board previews
 

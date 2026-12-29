@@ -1,10 +1,14 @@
 # AI handover: Amiga 72-pin FPM SIMM
 
-Last updated: 9 November 2026.
+Last updated: 29 December 2026.
 
-Reviewed source baseline: `5a90faf34ac0664407d348f80cab60a2ef8e9f58` on `main`.
+Reviewed source baseline: `b6bf8ff9898979521396618cf54d43f41eb394d4` on `main`.
 This identifies the source reviewed before this documentation change, not a
 claim that a later checkout or manufacturing batch uses that exact commit.
+
+## 29 December 2026 · Reproduction and safety
+
+The [safety notice](../DISCLAIMER.md) and [reproduction terms](../NOTICE.md#permission-to-reproduce) apply to this project. Personal and non-commercial builds are free of licence fees. Sales and other commercial use require permission. Preserve the existing artwork and template credits. This update changes no design or manufacturing files and adds no hardware test results.
 
 ## Resume here
 
@@ -14,7 +18,7 @@ The project is the A7 common PCB for 4 MB single-sided and 8 MB double-sided
 5 V FPM modules, intended for Amiga 4000 experiments. Paul of UK Computing,
 Jon of JMC Electronics and AI assistance through Codex are credited collaborators.
 
-## Current position
+## Position on 24 October 2026
 
 - **24 October 2026, owner report:** fabrication of the **15 JLCPCB PCBs is complete and the boards are in transit**. No independent carrier verification was performed.
 - Receipt, finished-board inspection, assembly, socket fit and Amiga testing remain pending. Do not describe the first prototype as operational.
@@ -52,7 +56,7 @@ The generated report was not substituted for the archived repository report.
 This verifies JSON logical mapping only, not native CAD parity, timing or hardware.
 Read [testing](TESTING.md) and [compatibility research](compatibility-research.md).
 
-## Next actions
+## Next actions recorded on 24 October 2026
 
 1. Review this documentation PR; merge only when authorised.
 2. When boards arrive, record receipt and inspect quantity, thickness, edges, contacts, mask/silk and artwork before fitting.

@@ -6,6 +6,7 @@ authoritative homes for assembly, fabrication and compatibility.
 
 | Subject | Authoritative home |
 | --- | --- |
+| Safety before ordering or assembly | [DISCLAIMER.md](../DISCLAIMER.md) |
 | AI continuation/current work | [AI-HANDOVER.md](AI-HANDOVER.md) |
 | Design structure and invariants | [ARCHITECTURE.md](ARCHITECTURE.md) |
 | Development setup | [DEVELOPMENT.md](DEVELOPMENT.md) |

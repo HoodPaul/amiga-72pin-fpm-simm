@@ -3,6 +3,11 @@
 Selected project milestones. Source revisions, fabrication progress and hardware
 validation are separate; see [project history](docs/PROJECT-HISTORY.md).
 
+## 29 December 2026 · Reproduction and safety
+
+- Added the [safety notice](DISCLAIMER.md) and a warning in the README.
+- Clarified [permission for personal and non-commercial builds](NOTICE.md#permission-to-reproduce) and how to request commercial use. The PCB and fabrication files are unchanged.
+
 ## 9 November 2026: alternative DRAM sourcing research
 
 - Add **LG/GoldStar GM71C18160CJ-6/-7** and **Samsung KM416C1200AJ-6/-7** as **high-confidence, untested candidate** replacements for future Rev A7 builds.

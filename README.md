@@ -2,7 +2,14 @@
 
 A common PCB for **4 MB single-sided** and **8 MB double-sided** 5 V FPM SIMMs, developed for Amiga 4000 motherboard memory configurations. Current revision: **A7**.
 
-The project began with a wish to make RAM that visually matches Re-Amiga systems: **black PCB, white silkscreen and gold contacts and exposed pads**. It is a collaboration between **Paul of UK Computing Limited**, **Jon of JMC Electronics** and **AI assistance through Codex**.
+> [!WARNING]
+> **Hobbyist project. Build and use at your own risk.**
+>
+> Developed with AI assistance under human guidance. Designs may contain errors or untested revisions. Always independently verify before manufacturing, assembling or connecting to valuable hardware.
+>
+> Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
+
+The project began with a wish to make RAM that visually matches Re-Amiga systems: **black PCB, white silkscreen and gold contacts and exposed pads**.
 
 **FIRST SUCCESSFUL HARDWARE TEST: 7 November 2026.** Five custom Rev A7 SIMMs installed in an Amiga 4000D were recognised by Kickstart Memory Scan as **18.00 MB total (2.00 MB Chip RAM + 16.00 MB Fast RAM)**. The Chip RAM socket contained one physically **8 MB double-sided** module, recognised as **2 MB Chip RAM**; the four Fast RAM sockets contained four **4 MB front-only** modules. Paul reports the machine alive and working. This establishes initial detection and operation, not a completed extended memory, refresh, retention or graphics/DMA diagnostic. See the [first hardware test report](docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md).
 
@@ -112,6 +119,10 @@ The current silkscreen preserves the manually edited layout, with UK Computing a
 | [JLCPCB production review](docs/JLCPCB-PRODUCTION-REVIEW.md) | Original-to-CAM comparison, compensated drills and confirmation action |
 | [Project history](docs/PROJECT-HISTORY.md) | A1–A7 development record |
 | [NOTICE.md](NOTICE.md) | Template attribution and supplied artwork |
+
+## Reproduction
+
+You may make this board or have it made for **personal and non-commercial use only**. We charge no licence fee. Please [contact us](https://ukcomputing.co.uk/contact-us/) for permission before selling boards or kits or making any other commercial use of the design. See the [reproduction terms](NOTICE.md#permission-to-reproduce).
 
 ## Attribution
 

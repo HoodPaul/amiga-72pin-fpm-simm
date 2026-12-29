@@ -2,9 +2,15 @@
 
 Last updated: 29 December 2026.
 
-Reviewed source baseline: `7ffd5dba682106043f3e4e57f4983ee20de878ec` on `main`.
+Reviewed source baseline: `b1f5bc1b3c891a7d4587a51b0df863a5fb17bea8` on `main`.
 This identifies the source reviewed before this documentation change, not a
 claim that a later checkout or manufacturing batch uses that exact commit.
+
+## 29 December 2026 · KiCad board previews
+
+Rendered both sides of the Rev A7 SIMM in KiCad 10.0.9 from `b1f5bc1b3c89`. The temporary render copy hides components and solder paste to show the gold pads. Checked the images, board markings and local links. The PCB and manufacturing files are unchanged.
+
+The initial A4000D result remains 18 MB detected. Extended memory and refresh tests are still outstanding.
 
 ## 29 December 2026 · Project links
 

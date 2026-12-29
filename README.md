@@ -22,12 +22,13 @@ Paul reported that the machine was working. Extended memory, refresh, retention 
 
 ## Board preview
 
-The black PCB, white silkscreen and gold contacts were chosen to match Re-Amiga systems.
+These KiCad renders show the bare A7 board with the black solder mask, white silkscreen and gold contacts chosen to match Re-Amiga systems. Specify the finish and contact plating when ordering.
 
-![Front appearance](previews/appearance-front.png)
-![Rear appearance](previews/appearance-rear.png)
+![Front of the A7 SIMM with two DRAM positions and gold edge contacts](previews/kicad-front.png)
 
-These are unpopulated CAD appearance previews: black solder mask, white silkscreen and gold exposed pads. Actual colours and contact plating are fabrication choices.
+![Rear of the A7 SIMM showing the population and link settings](previews/kicad-rear.png)
+
+[Front layout drawing](previews/appearance-front.png) · [Rear layout drawing](previews/appearance-rear.png) · [Installed modules](docs/hardware-tests/2026-11-07/a4000d-reva7-installed-simms.png)
 
 ## PCB and files
 

@@ -35,6 +35,8 @@ The comparison preserves:
 
 RPD1–RPD4 in older files and PD1–PD4 in A7 are component-reference aliases. KiCad version changes to numeric layer/net identifiers, UUID fields and save order are normalised; they are not treated as physical movement. No zone refill is performed by the audit.
 
+On 29 December 2026, the README gained [front](../previews/kicad-front.png) and [rear](../previews/kicad-rear.png) KiCad renders of the bare A7 board. The artwork and board revision are unchanged.
+
 ## Manufacturing-package correction
 
 An A7 packaging review removed two obsolete A6 inner-layer Gerber duplicates. The native PCB and current A7 exports were unchanged. The corrected package contains exactly four copper layers, described in [layer-file-map.txt](layer-file-map.txt) and the Gerber job manifest.

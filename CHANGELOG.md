@@ -3,6 +3,10 @@
 Selected project milestones. Source revisions, fabrication progress and hardware
 validation are separate; see [project history](docs/PROJECT-HISTORY.md).
 
+## 29 December 2026 · KiCad board previews
+
+- Added front and rear KiCad renders of the bare Rev A7 SIMM to the README. The original layout drawings remain available.
+
 ## 29 December 2026 · Project links, reproduction and safety
 
 - Linked the A7 and X1 SIMM designs and the A4000D IDE expansion. Aligned the project history and handover with the existing A4000D test report.

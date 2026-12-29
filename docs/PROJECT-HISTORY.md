@@ -91,4 +91,8 @@ The [7 November 2026 A4000D test](2026-11-07-FIRST-A4000D-HARDWARE-TEST.md) reco
 
 Paul supplied [four additional views](hardware-tests/2026-11-07/README.md) from the 7 November bench tests. They show a SIMM in its test socket, the 4 MB and 8 MB ATK tests in progress and the five modules installed together. The combined result remains 18 MB detected.
 
+## 29 December 2026 · SIMM project names
+
+The project is now called [Amiga 72-pin FPM SIMM (1M×16)](../README.md). The name identifies the organisation of each DRAM chip. Rev A7 remains the PCB revision for both module capacities.
+
 See [validation.txt](validation.txt) for current check results and [the README](../README.md) for assembly options, fabrication issues and attribution.

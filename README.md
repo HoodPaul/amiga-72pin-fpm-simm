@@ -1,6 +1,6 @@
-# Amiga 72-pin FPM SIMM
+# Amiga 72-pin FPM SIMM (1M×16)
 
-**Revision A7** uses one PCB for **4 MB single-sided** and **8 MB double-sided** 5 V FPM memory modules for the Amiga 4000.
+This 5 V, 32-bit SIMM for the Amiga 4000 uses **1M×16 fast page mode (FPM) DRAM chips**. On **Rev A7**, two chips on the front give **4 MB**. Fitting two more on the back gives **8 MB** on the same PCB.
 
 > [!WARNING]
 > **Hobbyist project. Build and use at your own risk.**
@@ -13,7 +13,7 @@
 
 [![Rev A7 SIMM in a test socket with two Hyundai HY5118160JC-70 chips visible](docs/hardware-tests/2026-11-07/rev-a7-test-socket.webp)](docs/hardware-tests/2026-11-07/rev-a7-test-socket.webp)
 
-On 7 November 2026, Kickstart Memory Scan recognised **18 MB** across five A7 modules fitted with Hyundai HY5118160JC-70 chips.
+On 7 November 2026, Kickstart Memory Scan recognised **18 MB** across five custom 72-pin FPM SIMMs (Rev A7) fitted with Hyundai HY5118160JC-70 chips.
 
 | Socket | Modules fitted | Memory detected |
 | --- | --- | --- |
@@ -150,7 +150,7 @@ This project is not a measured clone of PCB P1004B746400 / B7464 Rev.A.
 
 ## Related projects
 
-- [X1 SIMM for 1M × 4 DRAMs](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4) · See the separate layout for eight or sixteen NEC or Hyundai donor chips.
+- [Amiga 72-pin FPM SIMM (1M×4)](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4) · Rev X1 uses eight or sixteen NEC or Hyundai donor chips. This prototype awaits hardware testing.
 - [Amiga 4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) · Explore the dual IDE interface and floppy pass-through for the same desktop system.
 
 [Browse all our public Amiga projects on GitHub](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)

@@ -1,10 +1,16 @@
-# AI handover: Amiga 72-pin FPM SIMM
+# AI handover for Amiga 72-pin FPM SIMM (1M×16)
 
 Last updated: 29 December 2026.
 
-Reviewed source baseline: `d3e99a2dc3838de87a76dd99e91f068394c53177` on `main`.
+Reviewed source baseline: `585b9872bba091a76626c91eca698f355505787c` on `main`.
 This identifies the source reviewed before this documentation change, not a
 claim that a later checkout or manufacturing batch uses that exact commit.
+
+## 29 December 2026 · SIMM project names
+
+Use **Amiga 72-pin FPM SIMM (1M×16)** for this design and **Rev A7** for the PCB revision. The separate [Amiga 72-pin FPM SIMM (1M×4)](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4) uses Rev X1. The chip organisation distinguishes the designs because both support 4 MB and 8 MB assemblies.
+
+Checked the project links, chip counts and documentation changes against `585b9872bba0`. The CAD, BOMs, manufacturing files and test evidence are unchanged. The next hardware check is still a complete memory test with duration and errors recorded.
 
 ## 29 December 2026 · Test photographs
 

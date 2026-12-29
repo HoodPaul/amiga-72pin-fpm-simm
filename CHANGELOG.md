@@ -3,6 +3,10 @@
 Selected project milestones. Source revisions, fabrication progress and hardware
 validation are separate; see [project history](docs/PROJECT-HISTORY.md).
 
+## 29 December 2026 · Project name
+
+- Added the 1M×16 DRAM organisation to the [project name](README.md) to distinguish it from the 1M×4 design. Both capacities still use the Rev A7 PCB.
+
 ## 29 December 2026 · Memory test photographs
 
 - Added [photographs of the 4 MB and 8 MB tests and the five fitted SIMMs](docs/hardware-tests/2026-11-07/README.md). Recorded the displayed address ranges and test stages separately from the 18 MB Kickstart scan.
